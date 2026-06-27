@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Car Parts Showcase</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <nav>
+        <h2>Car Parts Store</h2>
+
+        <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/products">Products</a></li>
+            <li><a href="/contact">Contact</a></li>
+        </ul>
+    </nav>
+    <div class="marquee">
+        <div class="marquee-content">
+            🚗 Premium Quality Parts &nbsp;&nbsp;&nbsp;
+            🔥 Best Prices &nbsp;&nbsp;&nbsp;
+            ⚡ Fast Delivery &nbsp;&nbsp;&nbsp;
+            🛠️ Genuine Products &nbsp;&nbsp;&nbsp;
+            🚗 Premium Quality Parts &nbsp;&nbsp;&nbsp;
+            🔥 Best Prices &nbsp;&nbsp;&nbsp;
+            ⚡ Fast Delivery &nbsp;&nbsp;&nbsp;
+            🛠️ Genuine Products
+        </div>
+    </div>
+    <div class="container">
+        {% block content %}
+        {% endblock %}
+    </div>
+    <footer>
+        <p>© 2026 Car Parts Store. All Rights Reserved.</p>
+    </footer>
+
+</body>
+
+</html>

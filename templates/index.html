@@ -1,0 +1,60 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h1>Welcome to Car Parts Store</h1>
+
+<p>Your trusted destination for quality auto parts.</p>
+
+
+<section class="hero">
+    <h1>Premium Car Parts</h1>
+    
+
+    <p>
+        High quality spare parts for all vehicle types.
+        Reliable. Durable. Affordable.
+        
+    </p>
+
+    <a href="/products" class="btn">
+        View Products
+    </a>
+</section>
+
+
+<h2>Featured Products</h2>
+
+<div class="products">
+
+    {% for product in products %}
+
+    <div class="card">
+        <img src="{{ url_for('static', filename='images/' + product.image) }}" >
+        <h3>{{ product.name }}</h3>
+        <p>{{ product.description }}</p>
+    </div>
+
+    {% endfor %}
+
+</div>
+
+<section class="contact-section">
+    <h2>Contact Us</h2>
+    <div class="contact-box">
+        <div>
+            <h3>📞 Phone</h3>
+            <p>+91 9876543210</p>
+        </div>
+        <div>
+            <h3>Email</h3>
+            <p>arygshcd@gmail.com</p>
+
+        </div>
+        <div>
+            <h3>📍 Address</h3>
+            <p>Delhi, India</p>
+        </div>
+</section>
+
+{% endblock %}
